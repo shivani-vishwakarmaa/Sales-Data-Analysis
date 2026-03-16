@@ -15,7 +15,7 @@ This repository serves as a showcase of my skills in **Data Analysis, Python, SQ
 *   📁 **`data/`**: Contains the raw sales data (`superstore_sales.csv`).
 *   📁 **`notebooks/`**: Contains the main `sales_analysis.ipynb` file where the data cleaning, feature engineering, and visualizations are performed.
 *   📁 **`sql/`**: Contains `sales_queries.sql` showcasing advanced SQL queries to solve business problems.
-*   📁 **`dashboard/`**: *(Optional)* Planned directory for future interactive dashboards (e.g., Tableau, PowerBI).
+*   📁 **`dashboard/`**: [sales chart](https://github.com/shivani-vishwakarmaa/Sales-Data-Analysis/blob/main/images/sales_chart.png).
 
 ## Key Insights Discovered
 1.  **Seasonality:** Sales exhibit a strong seasonal spike during November and December, indicating significant holiday shopping behavior.
