@@ -1,42 +1,35 @@
-# Sales Data Analysis Project 📊
+# Superstore Sales Analysis
 
-## Overview
-This project involves a comprehensive exploratory data analysis (EDA) of a superstore's sales dataset. The goal of this analysis is to uncover key insights regarding sales trends, product performance, customer segments, and regional profitability. 
+This project looks at sales data from a superstore to figure out what's working, what's not, and where the money's coming from.
 
-This repository serves as a showcase of my skills in **Data Analysis, Python, SQL, and Data Visualization**.
+## What's in Here
 
-## Tools & Technologies Used
-*   **Python:** Used for data manipulation, cleaning, and analysis.
-    *   *Libraries:* `pandas`, `matplotlib`, `seaborn`
-*   **SQL:** Used for writing complex queries to extract advanced business insights, including CTEs and Window Functions.
-*   **Jupyter Notebook:** For interactive code execution and creating a narrative data story.
+- **data/** - Contains `superstore_sales.csv` with about 9,800 sales records. Each row has info on what was sold, who bought it, when, and how much they spent.
+- **notebooks/** - Has a Jupyter notebook with all the analysis code
+- **dashboard/** - Dashboard files
+- **images/** - Charts and graphs from the analysis
+- **Superstore_Sales_Analysis_Report.txt** - A written summary of the findings
 
-## Project Structure
-*   📁 **`data/`**: Contains the raw sales data (`superstore_sales.csv`).
-*   📁 **`notebooks/`**: Contains the main `sales_analysis.ipynb` file where the data cleaning, feature engineering, and visualizations are performed.
-*   📁 **`sql/`**: Contains `sales_queries.sql` showcasing advanced SQL queries to solve business problems.
-*   📁 **`dashboard/`**: [sales chart](https://github.com/shivani-vishwakarmaa/Sales-Data-Analysis/blob/main/images/sales_chart.png).
+## What the Data Shows
 
-## Key Insights Discovered
-1.  **Seasonality:** Sales exhibit a strong seasonal spike during November and December, indicating significant holiday shopping behavior.
-2.  **Top Categories:** The **Technology** and **Furniture** categories generate the vast majority of total revenue.
-3.  **Key Markets:** Geographically, **California** and **New York** are the dominant markets, drastically outperforming other states.
+The data covers product categories, customer info, locations, and sales amounts. Here's what stood out:
 
-## Advanced SQL Techniques Demonstrated
-The `sql/sales_queries.sql` file demonstrates proficiency in:
-*   **Window Functions:** Using `RANK()` to identify top-selling products partitioned by region.
-*   **Common Table Expressions (CTEs):** Used to calculate complex metrics like month-over-month (MoM) sales growth percentages.
-*   **Aggregations & Grouping:** Calculating total profits per customer to identify the top 5 most valuable clients.
+- Technology and Furniture bring in the most money
+- Office Supplies are underperforming
+- Sales pick up in the last quarter, especially November and December
+- California and New York are the biggest markets
 
-## How to Run This Project
-1. Clone the repository.
-2. Navigate to the `notebooks/` directory and open `sales_analysis.ipynb` using Jupyter Notebook or JupyterLab.
-3. Ensure you have the required libraries installed (`pip install pandas matplotlib seaborn`).
-4. Run the cells sequentially to reproduce the analysis.
+## How to Run It
 
-## Future Plans
-*   Build an interactive dashboard using Tableau or PowerBI to allow non-technical stakeholders to explore the data.
-*   Perform deeper predictive analysis (e.g., forecasting next quarter's sales using time-series modeling).
+1. Go to the notebooks folder
+2. Open `sales_analysis.ipynb` in Jupyter
+3. Run through the cells to see the analysis
 
----
-*Created by Shivani* | *Data Analyst Portfolio*
+## Key Takeaways
+
+- Focus more on Technology and Furniture products
+- Look into why Office Supplies aren't selling well
+- Think about expanding to states outside California and New York
+- Use the holiday season spike to plan marketing campaigns
+
+That's the gist of it!
