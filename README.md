@@ -1,5 +1,27 @@
 # Superstore Sales Analysis
 
+# Business Problem
+
+The company wants to analyze its Superstore sales data to understand performance across product categories, time periods, and geographical regions.
+
+Currently, sales are unevenly distributed:
+- Some product categories generate most of the revenue
+- Certain states dominate sales
+- Sales fluctuate across months (seasonality effect)
+
+Without understanding these patterns, the business risks:
+- Poor inventory allocation
+- Inefficient marketing spend
+- Missing opportunities in low-performing regions
+
+##  Objective
+
+The goal of this analysis is to:
+- Identify top-performing product categories
+- Understand seasonal sales trends
+- Analyze geographical sales distribution
+- Extract insights to support business decision-making
+
 This project looks at sales data from a superstore to figure out what's working, what's not, and where the money's coming from.
 
 ## What's in Here
